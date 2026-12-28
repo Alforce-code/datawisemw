@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="DataWise MW favicon">
+  <defs>
+    <linearGradient id="dw-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#002050"/>
+      <stop offset="55%" stop-color="#009DA0"/>
+      <stop offset="100%" stop-color="#00B0B0"/>
+    </linearGradient>
+    <linearGradient id="dw-bar-orange" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#FF5400"/>
+      <stop offset="100%" stop-color="#FF8A1F"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#FFFFFF"/>
+  <path d="M12 12h20c14 0 22 8.5 22 20s-8 20-22 20H14c9-3 14-10 14-20 0-8-4-14-16-20z" fill="none" stroke="url(#dw-grad)" stroke-width="5.5" stroke-linejoin="round"/>
+  <rect x="17" y="34" width="6" height="12" rx="1.5" fill="#002050"/>
+  <rect x="26" y="27" width="6" height="19" rx="1.5" fill="#009DA0"/>
+  <rect x="35" y="19" width="6" height="27" rx="1.5" fill="url(#dw-bar-orange)"/>
+  <path d="M12 46c11 2 24-4 36-18" fill="none" stroke="#002050" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="29" cy="41.5" r="2.6" fill="#FFFFFF" stroke="#009DA0" stroke-width="2"/>
+  <circle cx="40.5" cy="34.5" r="2.6" fill="#FFFFFF" stroke="#009DA0" stroke-width="2"/>
+  <circle cx="48" cy="27" r="2.6" fill="#FFFFFF" stroke="#FF6200" stroke-width="2"/>
+</svg>

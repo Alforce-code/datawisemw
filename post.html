@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Article &amp; Video — DataWise MW</title>
+  <meta name="description" content="Read practical data engineering articles or watch walkthrough videos from DataWise MW.">
+  <meta property="og:title" content="DataWise MW Insights">
+  <meta property="og:type" content="article">
+  <link rel="icon" type="image/png" href="assets/logo-mark.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-main">
+      <div class="container header-main-inner">
+        <div class="brand-group">
+          <a class="brand-logo" href="index.html" aria-label="DataWise MW home">
+            <img src="assets/logo-datawise.png" alt="DataWise MW logo" width="160" height="53">
+          </a>
+          <nav class="primary-nav" aria-label="Primary navigation">
+            <a class="nav-link" href="index.html">Home</a>
+            <a class="nav-link" href="services.html">Services</a>
+            <a class="nav-link active" href="articles.html">Content Hub</a>
+            <a class="nav-link" href="services.html#tools">Tools</a>
+          </nav>
+        </div>
+        <div class="header-actions">
+          <a class="login-link" href="contact.html">Contact</a>
+          <a class="btn btn-primary btn-sm" href="contact.html">Work with us</a>
+        </div>
+        <button class="mobile-toggle" type="button" data-mobile-open aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="header-sub">
+    <div class="reading-progress" aria-hidden="true"></div>
+    <div class="container header-sub-inner">
+      <div class="sub-left">
+        <a class="sticky-mark" href="index.html" aria-label="DataWise MW home"><img src="assets/logo-mark.png" alt="DataWise MW icon" width="30" height="30"></a>
+        <a class="sub-brand" href="articles.html">Insights</a>
+        <nav class="sub-nav-links">
+          <a href="articles.html">← All Writings &amp; Videos</a>
+        </nav>
+      </div>
+      <div class="sub-right">
+        <button class="search-trigger search-trigger-top" type="button" data-search-open aria-label="Search site">
+          <span>Search</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <header class="article-hero">
+      <div class="container">
+        <div class="article-kicker" id="post-kicker"><span>INSIGHTS</span></div>
+        <h1 class="article-title" id="post-title">Loading content...</h1>
+        <p class="article-subtitle" id="post-excerpt"></p>
+      </div>
+    </header>
+
+    <div class="container">
+      <div class="editorial-layout">
+        <!-- Left Sticky TOC -->
+        <aside class="left-rail" aria-label="Table of contents">
+          <div class="rail-sticky">
+            <nav class="toc-box">
+              <div class="toc-heading">On this page</div>
+              <ul class="toc-list" id="post-toc"></ul>
+            </nav>
+            <div class="left-promo-card">
+              <h3>Need help with your data?</h3>
+              <p>Talk with DataWise MW about cleaning, analysis, dashboards, or team training.</p>
+              <a class="left-promo-link" href="contact.html">Contact us →</a>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Main Article / Video Body -->
+        <article class="article-main">
+          <div id="post-media"></div>
+          <div id="post-body"></div>
+          <div id="post-actions" style="margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--border-color);display:flex;flex-wrap:wrap;gap:0.75rem;"></div>
+        </article>
+
+        <!-- Right Rail -->
+        <aside class="right-rail" aria-label="Sidebar">
+          <div class="author-block">
+            <div class="author-name" id="post-author">by DataWise MW Team</div>
+            <div class="author-date" id="post-meta">Updated</div>
+          </div>
+
+          <div class="poster-card">
+            <div class="poster-card-content">
+              <div class="poster-eyebrow">DataWise MW</div>
+              <h3>Insights &amp; Guides</h3>
+              <p>Explore more practical articles and walkthrough videos from our team.</p>
+            </div>
+            <div class="poster-card-foot">
+              <img src="assets/logo-mark.png" alt="" width="34" height="34" style="background:#fff;border-radius:8px;padding:3px;">
+              <a class="poster-pill" href="articles.html">Browse ↗</a>
+            </div>
+          </div>
+
+          <div class="popular-posts">
+            <h3>More content</h3>
+            <div data-popular-posts></div>
+          </div>
+
+          <div class="rail-sticky">
+            <div class="rail-newsletter">
+              <h3>Get practical data tips</h3>
+              <p>Subscribe for updates from DataWise MW.</p>
+              <form data-mailto-subscribe>
+                <label class="sr-only" for="post-rail-email">Email</label>
+                <input id="post-rail-email" type="email" placeholder="Enter email" required>
+                <button class="btn btn-primary" type="submit">Subscribe</button>
+              </form>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:0;">
+        <span>&copy; <span data-year>2026</span> DataWise MW · <a href="mailto:datawisemw@gmail.com" style="color:#fff;text-decoration:underline;">datawisemw@gmail.com</a></span>
+        <div>
+          <strong>Built in Malawi</strong>
+          <a class="footer-admin-link" href="studio.html" rel="nofollow">Admin</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-drawer" id="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+    <div class="mobile-drawer-panel">
+      <div class="mobile-drawer-head">
+        <img src="assets/logo-datawise.png" alt="DataWise MW" height="32" style="width:auto;">
+        <button class="mobile-toggle" type="button" data-mobile-close aria-label="Close menu">✕</button>
+      </div>
+      <div class="mobile-drawer-links">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services &amp; Tools</a>
+        <a href="articles.html">Videos &amp; Writings</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="search-modal" id="search-modal" role="dialog" aria-modal="true" aria-label="Search DataWise MW">
+    <div class="search-modal-box">
+      <div class="search-modal-head">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="#002050" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="#002050" stroke-width="2" stroke-linecap="round"/></svg>
+        <input id="global-search-input" type="search" placeholder="Search services, writings, or videos..." autocomplete="off">
+        <button class="btn btn-ghost btn-sm" type="button" data-search-close>Close</button>
+      </div>
+      <div class="search-results" id="global-search-results"></div>
+    </div>
+  </div>
+
+  <script src="js/admin-auth.js"></script>
+  <script src="js/content-store.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', async function () {
+      var params = new URLSearchParams(window.location.search);
+      var id = params.get('id');
+      var post = (id && window.DWStore.getPostById(id)) || window.DWStore.getAllPosts()[0];
+      if (!post) return;
+
+      document.title = post.title + ' — DataWise MW';
+      document.getElementById('post-kicker').innerHTML =
+        '<span>' + window.DWStore.escapeHtml(post.type === 'video' ? 'VIDEO' : 'WRITING') + '</span>' +
+        '<span class="sep">|</span><span>' + window.DWStore.escapeHtml(post.category || 'INSIGHTS') + '</span>';
+      document.getElementById('post-title').textContent = post.title;
+      document.getElementById('post-excerpt').textContent = post.excerpt || '';
+      document.getElementById('post-author').textContent = 'by ' + (post.author || 'DataWise MW Team');
+      document.getElementById('post-meta').textContent = 'Updated ' + (post.updatedAt || '') + (post.readTime ? ' · ' + post.readTime : '');
+
+      var mediaEl = document.getElementById('post-media');
+      if (post.type === 'video') {
+        if (post.localVideoKey) {
+          try {
+            var vBlob = await window.DWStore.getMediaBlob(post.localVideoKey);
+            if (vBlob) {
+              var vUrl = URL.createObjectURL(vBlob);
+              mediaEl.innerHTML = '<div class="video-embed-wrap"><video controls playsinline preload="metadata" src="' + vUrl + '"></video></div>';
+            }
+          } catch (e) {}
+        } else if (post.videoUrl) {
+          var embed = window.DWStore.toEmbedUrl(post.videoUrl);
+          if (embed) {
+            mediaEl.innerHTML = '<div class="video-embed-wrap"><iframe src="' + embed + '" title="' + window.DWStore.escapeHtml(post.title) + '" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>';
+          } else {
+            mediaEl.innerHTML = '<div class="video-embed-wrap"><video controls playsinline preload="metadata" src="' + window.DWStore.escapeHtml(post.videoUrl) + '"></video></div>';
+          }
+        } else {
+          mediaEl.innerHTML = '<figure class="article-figure" style="margin-top:0;"><img src="' + window.DWStore.escapeHtml(post.cover || 'assets/video-cover-code.jpg') + '" alt="' + window.DWStore.escapeHtml(post.title) + '"></figure>';
+        }
+      } else {
+        var coverSrc = post.cover || 'assets/article-cleaning.jpg';
+        mediaEl.innerHTML = '<figure class="article-figure" style="margin-top:0;"><img id="post-cover-img" src="' + window.DWStore.escapeHtml(coverSrc) + '" alt="' + window.DWStore.escapeHtml(post.title) + '"></figure>';
+        if (post.localCoverKey) {
+          try {
+            var cBlob = await window.DWStore.getMediaBlob(post.localCoverKey);
+            if (cBlob) document.getElementById('post-cover-img').src = URL.createObjectURL(cBlob);
+          } catch (e) {}
+        }
+      }
+
+      var rendered = window.DWStore.renderMarkdown(post.body || '');
+      document.getElementById('post-body').innerHTML = rendered.html;
+
+      var tocEl = document.getElementById('post-toc');
+      if (rendered.toc.length) {
+        tocEl.innerHTML = rendered.toc.map(function (t, i) {
+          return '<li><a href="#' + t.id + '"' + (i === 0 ? ' class="active"' : '') + '>' + window.DWStore.escapeHtml(t.text) + '</a></li>';
+        }).join('');
+        if (window.dwInitScrollSpy) window.dwInitScrollSpy();
+      } else {
+        tocEl.innerHTML = '<li><a href="#post-body" class="active">Overview</a></li>';
+      }
+
+      var isAdmin = window.DWAuth && window.DWAuth.isAdmin();
+      var actionsEl = document.getElementById('post-actions');
+      actionsEl.innerHTML =
+        '<a class="btn btn-outline btn-sm" href="articles.html">← Back to Content Hub</a>' +
+        (isAdmin && !post.builtIn ? '<a class="btn btn-primary btn-sm" href="studio.html?edit=' + encodeURIComponent(post.id) + '">Edit Post</a>' : '') +
+        '<a class="btn btn-teal btn-sm" href="contact.html">Ask about this topic</a>';
+    });
+  </script>
+</body>
+</html>

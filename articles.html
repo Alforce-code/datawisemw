@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Videos &amp; Writings Hub — DataWise MW</title>
+  <meta name="description" content="Browse DataWise MW articles, data cleaning guides, dashboard walkthroughs, and tutorial videos.">
+  <meta property="og:title" content="Videos &amp; Writings Hub — DataWise MW">
+  <meta property="og:description" content="Practical writings and tutorial videos on data cleaning, validation, analysis, and dashboards.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="assets/logo-mark.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-main">
+      <div class="container header-main-inner">
+        <div class="brand-group">
+          <a class="brand-logo" href="index.html" aria-label="DataWise MW home">
+            <img src="assets/logo-datawise.png" alt="DataWise MW logo" width="160" height="53">
+          </a>
+          <nav class="primary-nav" aria-label="Primary navigation">
+            <a class="nav-link" href="index.html">Home</a>
+            <a class="nav-link" href="services.html">Services</a>
+            <a class="nav-link active" href="articles.html">Content Hub</a>
+            <a class="nav-link" href="services.html#tools">Tools</a>
+          </nav>
+        </div>
+        <div class="header-actions">
+          <a class="login-link" href="contact.html">Contact</a>
+          <a class="btn btn-primary btn-sm" href="contact.html">Work with us</a>
+        </div>
+        <button class="mobile-toggle" type="button" data-mobile-open aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="header-sub">
+    <div class="reading-progress" aria-hidden="true"></div>
+    <div class="container header-sub-inner">
+      <div class="sub-left">
+        <a class="sticky-mark" href="index.html" aria-label="DataWise MW home"><img src="assets/logo-mark.png" alt="DataWise MW icon" width="30" height="30"></a>
+        <a class="sub-brand" href="articles.html">Insights</a>
+        <nav class="sub-nav-links" aria-label="Filter links">
+          <a href="articles.html">All</a>
+          <a href="articles.html?type=article">Writings</a>
+          <a href="articles.html?type=video">Videos</a>
+          <a href="services.html">Services</a>
+        </nav>
+      </div>
+      <div class="sub-right">
+        <button class="search-trigger search-trigger-top" type="button" data-search-open aria-label="Search site">
+          <span>Search</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Banner -->
+  <section class="hero-banner" aria-label="DataWise MW Content Hub banner" style="min-height:190px;padding:2.5rem 0;">
+    <div class="container">
+      <div class="hero-banner-inner">
+        <div class="hero-banner-kicker">
+          <img src="assets/logo-mark.png" alt="" width="24" height="24">
+          <span>DataWise MW Videos &amp; Writings</span>
+        </div>
+        <p style="margin:0 auto;max-width:520px;color:var(--text-body);font-size:0.98rem;">Practical guides, data-cleaning lessons, and video walkthroughs published by DataWise MW.</p>
+      </div>
+    </div>
+  </section>
+
+  <main id="main-content" class="container" style="padding-bottom:4rem;">
+    <div class="filter-bar">
+      <div class="filter-tabs" role="tablist" aria-label="Filter by content type">
+        <button class="tab-btn active" type="button" data-filter-type="all">All</button>
+        <button class="tab-btn" type="button" data-filter-type="article">Writings</button>
+        <button class="tab-btn" type="button" data-filter-type="video">Videos</button>
+      </div>
+      <div class="filter-controls">
+        <label class="sr-only" for="hub-category">Category</label>
+        <select id="hub-category" class="select" style="width:auto;min-width:170px;">
+          <option value="all">All categories</option>
+          <option value="Data Cleaning">Data Cleaning</option>
+          <option value="Data Validation">Data Validation</option>
+          <option value="System Integration">System Integration</option>
+          <option value="Analysis">Analysis</option>
+          <option value="Dashboards">Dashboards</option>
+          <option value="Health Data">Health Data</option>
+          <option value="Training">Training</option>
+          <option value="Business">Business</option>
+        </select>
+        <label class="sr-only" for="hub-search">Search content</label>
+        <input id="hub-search" class="input" type="search" placeholder="Search titles or topics..." style="width:220px;">
+      </div>
+    </div>
+
+    <div class="card-grid cols-3" id="hub-grid"></div>
+    <div class="empty-state" id="hub-empty" hidden>
+      <h3 style="margin-bottom:0.5rem;">No matching posts found</h3>
+      <p style="color:var(--text-muted);margin-bottom:1.25rem;">Try clearing your search or selecting another category.</p>
+      <button class="btn btn-primary btn-sm" type="button" id="hub-reset-btn">Show all posts</button>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:0;">
+        <span>&copy; <span data-year>2026</span> DataWise MW · <a href="mailto:datawisemw@gmail.com" style="color:#fff;text-decoration:underline;">datawisemw@gmail.com</a></span>
+        <div>
+          <strong>Built in Malawi</strong>
+          <a class="footer-admin-link" href="studio.html" rel="nofollow">Admin</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-drawer" id="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+    <div class="mobile-drawer-panel">
+      <div class="mobile-drawer-head">
+        <img src="assets/logo-datawise.png" alt="DataWise MW" height="32" style="width:auto;">
+        <button class="mobile-toggle" type="button" data-mobile-close aria-label="Close menu">✕</button>
+      </div>
+      <div class="mobile-drawer-links">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services &amp; Tools</a>
+        <a href="articles.html" class="active">Videos &amp; Writings</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="search-modal" id="search-modal" role="dialog" aria-modal="true" aria-label="Search DataWise MW">
+    <div class="search-modal-box">
+      <div class="search-modal-head">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="#002050" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="#002050" stroke-width="2" stroke-linecap="round"/></svg>
+        <input id="global-search-input" type="search" placeholder="Search services, writings, or videos..." autocomplete="off">
+        <button class="btn btn-ghost btn-sm" type="button" data-search-close>Close</button>
+      </div>
+      <div class="search-results" id="global-search-results"></div>
+    </div>
+  </div>
+
+  <script src="js/content-store.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var grid = document.getElementById('hub-grid');
+      var empty = document.getElementById('hub-empty');
+      var catSel = document.getElementById('hub-category');
+      var searchInput = document.getElementById('hub-search');
+      var resetBtn = document.getElementById('hub-reset-btn');
+      var typeButtons = document.querySelectorAll('[data-filter-type]');
+      var activeType = 'all';
+
+      var params = new URLSearchParams(window.location.search);
+      if (params.get('type')) activeType = params.get('type');
+      if (params.get('category')) catSel.value = params.get('category');
+
+      typeButtons.forEach(function (btn) {
+        btn.classList.toggle('active', btn.dataset.filterType === activeType);
+        btn.addEventListener('click', function () {
+          activeType = btn.dataset.filterType;
+          typeButtons.forEach(function (b) { b.classList.toggle('active', b === btn); });
+          render();
+        });
+      });
+
+      catSel.addEventListener('change', render);
+      searchInput.addEventListener('input', render);
+      resetBtn.addEventListener('click', function () {
+        activeType = 'all';
+        catSel.value = 'all';
+        searchInput.value = '';
+        typeButtons.forEach(function (b) { b.classList.toggle('active', b.dataset.filterType === 'all'); });
+        render();
+      });
+
+      function render() {
+        var posts = window.DWStore.getAllPosts();
+        var cat = catSel.value;
+        var q = (searchInput.value || '').trim().toLowerCase();
+
+        var filtered = posts.filter(function (p) {
+          if (activeType !== 'all' && p.type !== activeType) return false;
+          if (cat !== 'all' && (p.category || '').toLowerCase() !== cat.toLowerCase()) return false;
+          if (q && !(p.title + ' ' + p.excerpt + ' ' + p.category + ' ' + (p.body || '')).toLowerCase().includes(q)) return false;
+          return true;
+        });
+
+        if (!filtered.length) {
+          grid.innerHTML = '';
+          empty.hidden = false;
+          return;
+        }
+        empty.hidden = true;
+
+        grid.innerHTML = filtered.map(function (p) {
+          var isVid = p.type === 'video';
+          var fallback = isVid ? 'assets/video-cover-code.jpg' : 'assets/article-cleaning.jpg';
+          var imgAttr = p.localCoverKey ? 'data-cover-key="' + window.DWStore.escapeHtml(p.localCoverKey) + '" src="' + fallback + '"' : 'src="' + window.DWStore.escapeHtml(p.cover || fallback) + '"';
+          return '<a class="content-card" href="post.html?id=' + encodeURIComponent(p.id) + '" style="text-decoration:none;">' +
+            '<div class="content-card-media">' +
+              '<img ' + imgAttr + ' alt="' + window.DWStore.escapeHtml(p.title) + '" loading="lazy">' +
+              '<span class="type-pill' + (isVid ? ' video' : '') + '">' + (isVid ? 'Video' : 'Article') + '</span>' +
+            '</div>' +
+            '<div class="content-card-body">' +
+              '<div class="content-card-kicker">' + window.DWStore.escapeHtml(p.category || 'Insights') + '</div>' +
+              '<h3>' + window.DWStore.escapeHtml(p.title) + '</h3>' +
+              '<p>' + window.DWStore.escapeHtml(p.excerpt || '') + '</p>' +
+              '<div class="content-card-meta"><span>' + window.DWStore.escapeHtml(p.updatedAt || '') + '</span><span>' + window.DWStore.escapeHtml(p.readTime || '') + '</span></div>' +
+            '</div></a>';
+        }).join('');
+
+        grid.querySelectorAll('img[data-cover-key]').forEach(async function (img) {
+          try {
+            var blob = await window.DWStore.getMediaBlob(img.dataset.coverKey);
+            if (blob) img.src = URL.createObjectURL(blob);
+          } catch (e) {}
+        });
+      }
+
+      render();
+    });
+  </script>
+</body>
+</html>

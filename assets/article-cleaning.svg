@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Placeholder: Data cleaning pipeline transforming raw notebooks into structured records">
+  <defs>
+    <linearGradient id="acbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F4F7FA"/>
+      <stop offset="100%" stop-color="#E4F7F7"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#acbg)"/>
+  <!-- Raw side -->
+  <rect x="48" y="70" width="260" height="270" rx="14" fill="#FFFFFF" stroke="#DCE3EA" stroke-width="2"/>
+  <rect x="48" y="70" width="260" height="42" rx="14" fill="#002050"/>
+  <rect x="48" y="96" width="260" height="16" fill="#002050"/>
+  <text x="178" y="96" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">RAW SCATTERED RECORDS</text>
+  <g font-family="monospace" font-size="13" fill="#566573">
+    <text x="72" y="148">+265 888-12 34 56</text>
+    <text x="72" y="182">0999123456 (typo?)</text>
+    <text x="72" y="216">MK 45,000.00 / 45k</text>
+    <text x="72" y="250">Blantyre / BT / blytr</text>
+    <text x="72" y="284">12/04/26  vs  Apr 12</text>
+    <text x="72" y="316" fill="#FF6200">Duplicate row flagged</text>
+  </g>
+  <!-- Center Arrow -->
+  <circle cx="400" cy="205" r="40" fill="#009DA0"/>
+  <path d="M384 205h30m-11-11 11 11-11 11" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="400" y="272" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#002050">PYTHON + SQL</text>
+  <text x="400" y="290" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#566573">Validation Rules</text>
+  <!-- Clean side -->
+  <rect x="492" y="70" width="260" height="270" rx="14" fill="#FFFFFF" stroke="#009DA0" stroke-width="2.5"/>
+  <rect x="492" y="70" width="260" height="42" rx="14" fill="#009DA0"/>
+  <rect x="492" y="96" width="260" height="16" fill="#009DA0"/>
+  <text x="622" y="96" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">CLEAN, TRUSTED DATA</text>
+  <g font-family="monospace" font-size="13" fill="#002050">
+    <text x="516" y="148">+265888123456   ✓</text>
+    <text x="516" y="182">+265999123456   ✓</text>
+    <text x="516" y="216">45000.00 MWK    ✓</text>
+    <text x="516" y="250">Blantyre        ✓</text>
+    <text x="516" y="284">2026-04-12      ✓</text>
+    <text x="516" y="316" fill="#009DA0">0 silent deletes ✓</text>
+  </g>
+  <text x="400" y="398" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#566573">ILLUSTRATIVE PLACEHOLDER · REPLACE WITH REAL PHOTO (article-cleaning, 1200×675px)</text>
+</svg>

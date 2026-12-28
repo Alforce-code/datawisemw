@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DataWise MW — Clean Data, Clear Analysis &amp; Data Engineering in Malawi</title>
+  <meta name="description" content="DataWise MW is a Malawi-based data engineering and analytics practice turning messy, scattered records into trustworthy data, dashboards, and clear answers using Python, SQL, and Excel.">
+  <meta property="og:title" content="DataWise MW — From Raw Records to Clear Answers">
+  <meta property="og:description" content="Data cleaning, validation, system integration, safe migration, record matching, end-to-end analysis, dashboards, AI-assisted data work, and training in Malawi.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/logo-original.jpg">
+  <link rel="icon" type="image/png" href="assets/logo-mark.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Primary Header -->
+  <header class="site-header">
+    <div class="header-main">
+      <div class="container header-main-inner">
+        <div class="brand-group">
+          <a class="brand-logo" href="index.html" aria-label="DataWise MW home">
+            <img src="assets/logo-datawise.png" alt="DataWise MW logo" width="160" height="53">
+          </a>
+          <nav class="primary-nav" aria-label="Primary navigation">
+            <div class="nav-item-wrap">
+              <button class="nav-link" type="button" aria-expanded="false">
+                Why DataWise
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <div class="nav-dropdown">
+                <a href="index.html#how-we-work">How We Work<small>Show every step, report limits honestly</small></a>
+                <a href="index.html#core-services">Real-World Records<small>Turning scattered files into structured data</small></a>
+                <a href="index.html#faq">FAQ<small>Common questions before starting</small></a>
+              </div>
+            </div>
+            <div class="nav-item-wrap">
+              <button class="nav-link" type="button" aria-expanded="false">
+                Services
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <div class="nav-dropdown">
+                <a href="services.html#cleaning">Data Cleaning &amp; Validation<small>Standardize &amp; catch errors early</small></a>
+                <a href="services.html#integration">Integration &amp; Migration<small>Connect systems, dry runs &amp; rollbacks</small></a>
+                <a href="services.html#analysis">End-to-End Analysis<small>Descriptive, statistical &amp; predictive</small></a>
+                <a href="services.html#dashboards">Dashboards &amp; Training<small>Power BI, Looker Studio, Excel &amp; Python</small></a>
+              </div>
+            </div>
+            <a class="nav-link" href="articles.html">Content Hub</a>
+            <a class="nav-link" href="services.html#tools">Tools</a>
+          </nav>
+        </div>
+
+        <div class="header-actions">
+          <a class="login-link" href="contact.html">Contact</a>
+          <a class="btn btn-primary btn-sm" href="contact.html">Work with us</a>
+        </div>
+
+        <button class="mobile-toggle" type="button" data-mobile-open aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Secondary Sticky Sub-Header -->
+  <div class="header-sub">
+    <div class="reading-progress" aria-hidden="true"></div>
+    <div class="container header-sub-inner">
+      <div class="sub-left">
+        <a class="sticky-mark" href="index.html" aria-label="DataWise MW home">
+          <img src="assets/logo-mark.png" alt="DataWise MW icon" width="30" height="30">
+        </a>
+        <a class="sub-brand" href="articles.html">Insights</a>
+        <nav class="sub-nav-links" aria-label="Insights categories">
+          <a href="articles.html?category=Data%20Cleaning">Data Cleaning</a>
+          <a href="articles.html?category=Analysis">Analysis</a>
+          <a href="articles.html?category=Dashboards">Dashboards</a>
+          <a href="articles.html?type=video">Videos</a>
+          <a href="services.html">Services</a>
+        </nav>
+      </div>
+
+      <div class="sub-right">
+        <button class="search-trigger search-trigger-top" type="button" data-search-open aria-label="Search site">
+          <span>Search</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+        <div class="sticky-cta-group">
+          <a class="login-link" style="font-size:0.9rem;font-weight:500;color:var(--text-primary);" href="contact.html">Contact</a>
+          <a class="btn btn-primary btn-sm" href="contact.html">Work with us</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Full-Width Tinted Subscribe Banner -->
+  <section class="hero-banner" aria-label="Subscribe to DataWise MW Insights">
+    <div class="banner-tile banner-tile-left" aria-hidden="true">
+      <img src="assets/hero-1.jpg" alt="Analytics dashboard displayed on a laptop desk" loading="lazy">
+    </div>
+    <div class="banner-tile banner-tile-right-top" aria-hidden="true">
+      <img src="assets/hero-2.jpg" alt="Team collaborating on data projects with laptops" loading="lazy">
+    </div>
+    <div class="banner-tile banner-tile-right-bottom" aria-hidden="true">
+      <img src="assets/hero-3.jpg" alt="Data engineer working with tablet near server racks" loading="lazy">
+      <span class="banner-tile-badge">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><polygon points="9,7 19,12 9,17" fill="currentColor"/></svg>
+      </span>
+    </div>
+
+    <div class="container">
+      <div class="hero-banner-inner">
+        <div class="hero-banner-kicker">
+          <span>Subscribe to the</span>
+          <img src="assets/logo-mark.png" alt="" width="24" height="24">
+          <span>DataWise MW Insights</span>
+        </div>
+        <form class="pill-form" data-mailto-subscribe aria-label="Subscribe via email">
+          <label class="sr-only" for="hero-email">Email address</label>
+          <input id="hero-email" type="email" placeholder="Enter email" required>
+          <button class="pill-icon-btn" type="submit" aria-label="Send subscription email">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="2"/><path d="M3 7l9 6 9-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Centered Title Header -->
+  <main id="main-content">
+    <header class="article-hero">
+      <div class="container">
+        <div class="article-kicker">
+          <span>Malawi</span><span class="sep">|</span><span>Data Engineering &amp; Analytics</span>
+        </div>
+        <h1 class="article-title">From Raw Records to Clear Answers You Can Trust</h1>
+        <p class="article-subtitle">DataWise MW turns messy, scattered records into clean, connected, and decision-ready data for businesses, clinics, schools, and organizations across Malawi and Africa.</p>
+      </div>
+    </header>
+
+    <!-- Main 3-Column Editorial Layout -->
+    <div class="container">
+      <div class="editorial-layout">
+
+        <!-- Left Sticky Rail: Table of Contents + Aqua Promo Card -->
+        <aside class="left-rail" aria-label="Table of contents">
+          <div class="rail-sticky">
+            <nav class="toc-box" aria-label="On this page">
+              <div class="toc-heading">On this page</div>
+              <ul class="toc-list">
+                <li><a href="#what-we-do" class="active">Why messy data holds teams back</a></li>
+                <li><a href="#core-services">Core engineering &amp; cleaning</a></li>
+                <li><a href="#analysis-end-to-end">End-to-end data analysis</a></li>
+                <li><a href="#dashboards-and-ai">Dashboards, AI &amp; training</a></li>
+                <li><a href="#how-we-work">How we work &amp; protect data</a></li>
+                <li><a href="#videos-and-writings">Latest videos &amp; writings</a></li>
+                <li><a href="#faq">Using DataWise MW FAQ</a></li>
+              </ul>
+            </nav>
+
+            <div class="left-promo-card">
+              <h3>Turn messy records into clear answers.</h3>
+              <p>Reach out to discuss your data, reporting goals, or practical team training.</p>
+              <a class="left-promo-link" href="contact.html">Get started →</a>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Center Editorial Article Column -->
+        <article class="article-main">
+
+          <!-- Inline Action Box -->
+          <div class="inline-cta-box">
+            <div class="inline-cta-title">
+              <span>Start working with</span>
+              <img src="assets/logo-mark.png" alt="" width="22" height="22">
+              <span>DataWise MW</span>
+            </div>
+            <form class="pill-form" data-mailto-subscribe>
+              <label class="sr-only" for="inline-email">Your email</label>
+              <input id="inline-email" type="email" placeholder="Enter your email" required>
+              <button class="pill-submit-btn" type="submit">Start a chat</button>
+            </form>
+          </div>
+
+          <section id="what-we-do">
+            <h2>Why messy data holds teams back</h2>
+            <p>Decisions are only as reliable as the records underneath them. Yet in everyday operations across Malawi and Africa, critical information rarely arrives in a neat database. It often begins in notebooks, separate spreadsheets, exported files, and digital records maintained across different teams.</p>
+            <p>That creates familiar challenges: inconsistent formats, duplicate entries, missing or irregular values, and mismatched labels across files. When those records are added up quickly without validation, totals drift and leaders lose trust in their reports.</p>
+            <p>DataWise MW builds for the <strong>real shape of everyday data</strong>. Using <a href="services.html#tools">Python, SQL, Excel, and modern analytics tools</a>, we take raw, scattered files and transform them into data you can trust, connect, and act on every day.</p>
+
+            <!-- Mid-article Callout Card -->
+            <div class="mid-callout">
+              <h3>Built for real-world operational records</h3>
+              <p>From business records and spreadsheets to program logs and institutional databases, we clean, validate, and structure data without silently deleting a single record.</p>
+              <a class="btn btn-primary" href="services.html">Explore all services</a>
+            </div>
+          </section>
+
+          <section id="core-services">
+            <h2>Core data engineering &amp; cleaning services</h2>
+            <p>Before running charts or forecasts, we put solid engineering underneath your records so errors are caught early instead of spreading into management reports.</p>
+
+            <h3>Data cleaning &amp; validation</h3>
+            <p>We standardize formats, dates, values, labels, and categories, remove duplicates carefully, and handle missing or impossible values transparently. Rather than silent deletions, our validation rules produce a clear <strong>quality report</strong> and a <strong>rejected-record list</strong> so your team can review and resolve edge cases with confidence.</p>
+
+            <figure class="article-figure">
+              <img src="assets/article-cleaning.jpg" alt="Analytics screen showing structured metrics, distributions, and trend charts" loading="lazy" width="1120" height="630">
+              <figcaption>Structured validation pipelines turn raw entries into consistent, dependable datasets ready for clear reporting.</figcaption>
+            </figure>
+
+            <!-- Generalized Before & After Example Table -->
+            <div class="table-wrap">
+              <div class="table-label">
+                <span>Before &amp; After Standardization</span>
+                <span style="font-size:0.72rem;font-weight:600;color:var(--text-muted);text-transform:none;letter-spacing:0;">Sample workflow</span>
+              </div>
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Field Type</th>
+                    <th>Raw Entry</th>
+                    <th>Cleaned Output</th>
+                    <th>Rule Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Identifier</td>
+                    <td class="cell-bad">rec_ 0042-a</td>
+                    <td class="cell-good">REC-0042-A</td>
+                    <td>Standardized</td>
+                  </tr>
+                  <tr>
+                    <td>Numeric value</td>
+                    <td class="cell-bad">45,000 approx</td>
+                    <td class="cell-good">45000.00</td>
+                    <td>Numeric parsed</td>
+                  </tr>
+                  <tr>
+                    <td>Category</td>
+                    <td class="cell-bad">grp / Group A</td>
+                    <td class="cell-good">Group A</td>
+                    <td>Mapped lookup</td>
+                  </tr>
+                  <tr>
+                    <td>Date</td>
+                    <td class="cell-bad">12/04/26</td>
+                    <td class="cell-good">2026-04-12</td>
+                    <td>ISO formatted</td>
+                  </tr>
+                  <tr>
+                    <td>Incomplete entry</td>
+                    <td class="cell-bad">---</td>
+                    <td class="cell-bad">NULL (flagged)</td>
+                    <td>Sent to review list</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3>System integration</h3>
+            <p>When teams copy files manually between tools, mistakes creep in fast. We connect systems, files, and APIs so clean data moves reliably on schedule with fewer repetitive tasks.</p>
+
+            <h3>Data migration</h3>
+            <p>Moving from spreadsheets to a database — or switching between platforms — should never put history at risk. Every migration follows four calm steps: <strong>field mapping</strong>, a <strong>dry run</strong> on copies, full <strong>reconciliation</strong> of row counts and totals, and a documented <strong>rollback plan</strong>.</p>
+
+            <h3>Record matching</h3>
+            <p>We identify when the same entity or record appears across different systems under slightly different spellings or identifiers, placing uncertain pairs in a human review list rather than merging blindly.</p>
+          </section>
+
+          <section id="analysis-end-to-end">
+            <h2>End-to-end data analysis</h2>
+            <p>Once your foundation is reliable, we help you ask clear questions and turn raw tables into honest, practical insight across every stage of analysis:</p>
+            <ul>
+              <li><strong>Exploratory analysis:</strong> profile your data, uncover patterns, spot outliers, and identify reporting gaps.</li>
+              <li><strong>Descriptive analysis:</strong> totals, averages, medians, trends, comparisons, and meaningful segments.</li>
+              <li><strong>Statistical analysis:</strong> distributions, confidence intervals, hypothesis tests, and A/B comparisons.</li>
+              <li><strong>Time series and forecasting:</strong> seasonality, growth patterns, and simple, explainable forecasts.</li>
+              <li><strong>Predictive analysis:</strong> classification and regression with machine learning, with accuracy measured and reported honestly.</li>
+              <li><strong>Business analysis:</strong> performance, operations, revenue, inventory, and service trends.</li>
+              <li><strong>Health and program data analysis:</strong> indicators, coverage, and trends, handled with the care sensitive data requires.</li>
+            </ul>
+
+            <figure class="article-figure">
+              <img src="assets/article-dashboard.jpg" alt="Laptop displaying a clean interactive reporting dashboard with charts and maps" loading="lazy" width="1120" height="630">
+              <figcaption>Dashboards and visual reports designed so decision makers can read the answer at a glance — in Power BI, Looker Studio, Excel, or Python charts.</figcaption>
+            </figure>
+          </section>
+
+          <section id="dashboards-and-ai">
+            <h2>Dashboards, AI-assisted work &amp; training</h2>
+            <h3>Dashboards and reporting</h3>
+            <p>We build clear dashboards, charts, and written reports in <strong>Power BI</strong>, <strong>Looker Studio</strong>, <strong>Excel</strong>, <strong>Google Sheets</strong>, and <strong>Python</strong> (<code>matplotlib</code> and <code>plotly</code>), matching the tool to your team's workflow and environment.</p>
+
+            <h3>Analytics in the tools you already use</h3>
+            <p>Not every organization needs new software. We build clean Excel and Google Sheets models with pivot tables and formulas, write maintainable SQL queries on PostgreSQL and SQLite, and deliver repeatable Python notebooks you can re-run whenever new files arrive.</p>
+
+            <h3>AI-assisted data work</h3>
+            <p>We use AI carefully for classification, matching, and text extraction from unstructured notes or forms — <strong>always checked by validation rules and measured for accuracy</strong> before results are trusted.</p>
+
+            <h3>Practical team training</h3>
+            <p>We equip staff with hands-on skills to clean, analyze, and report on their own records so good data habits stay inside your organization long after a project ends.</p>
+
+            <!-- Our Tools grid -->
+            <h3 id="tools-preview">Our tools</h3>
+            <div class="tools-grid">
+              <div class="tool-chip">Python<small>pandas · NumPy · scikit-learn</small></div>
+              <div class="tool-chip">Visualization<small>matplotlib · plotly</small></div>
+              <div class="tool-chip">SQL<small>PostgreSQL · SQLite</small></div>
+              <div class="tool-chip">Spreadsheets<small>Excel · Google Sheets</small></div>
+              <div class="tool-chip">BI Dashboards<small>Power BI · Looker Studio</small></div>
+              <div class="tool-chip">Workflows<small>Jupyter · Git &amp; GitHub</small></div>
+            </div>
+          </section>
+
+          <section id="how-we-work">
+            <h2>How we work &amp; protect personal data</h2>
+            <p>Our goal is to make clean, trustworthy data and clear analysis an everyday standard for businesses, clinics, schools, and organizations in Malawi and across Africa. Instead of black-box promises, we follow four commitments on every project:</p>
+            <ul>
+              <li><strong>We show our steps:</strong> cleaning scripts, rules, and formulas are documented so nothing is hidden.</li>
+              <li><strong>We test our rules:</strong> edge cases and rejected records are reviewed openly before results are published.</li>
+              <li><strong>We report limits honestly:</strong> missing data, assumptions, and error rates are stated clearly alongside every chart or model.</li>
+              <li><strong>We handle personal data with care:</strong> sensitive records are managed thoughtfully in line with Malawian data protection requirements.</li>
+            </ul>
+            <div class="mid-callout" style="border-top-color: var(--color-teal);">
+              <h3>DataWise MW is where messy data becomes something you can trust and act on.</h3>
+              <p>Have files, databases, or reporting questions you want to untangle? Tell us about your data and the answers you need.</p>
+              <a class="btn btn-primary" href="contact.html">Email DataWise MW</a>
+            </div>
+          </section>
+
+          <section id="videos-and-writings">
+            <h2>Latest videos &amp; writings</h2>
+            <p>Read practical guides, data-cleaning notes, and walkthrough videos published by the DataWise MW team.</p>
+            <div class="card-grid cols-2" id="home-latest-posts"></div>
+            <div style="display:flex;flex-wrap:wrap;gap:0.75rem;margin-top:1.25rem;">
+              <a class="btn btn-primary btn-sm" href="articles.html">Browse all content</a>
+            </div>
+          </section>
+
+          <section id="faq">
+            <h2>Using DataWise MW FAQ</h2>
+            <div class="faq-list">
+              <div class="faq-item">
+                <button class="faq-trigger" type="button" aria-expanded="false">
+                  <span>What kinds of records can DataWise MW work with?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-panel">
+                  <div class="faq-panel-inner">
+                    We work with spreadsheets, CSV and structured exports, SQL databases (PostgreSQL and SQLite), digitized records, and API feeds across business, operational, health, and program contexts.
+                  </div>
+                </div>
+              </div>
+              <div class="faq-item">
+                <button class="faq-trigger" type="button" aria-expanded="false">
+                  <span>Do you delete messy or duplicate records automatically?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-panel">
+                  <div class="faq-panel-inner">
+                    No. Original source files stay untouched. Every rule writes errors, uncertain matches, and duplicates into a separate rejected-record review list alongside a quality report so your team stays in control.
+                  </div>
+                </div>
+              </div>
+              <div class="faq-item">
+                <button class="faq-trigger" type="button" aria-expanded="false">
+                  <span>Which reporting tools do you build dashboards in?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-panel">
+                  <div class="faq-panel-inner">
+                    We deliver dashboards and reports in Power BI, Looker Studio, Excel, Google Sheets, and Python charts (matplotlib and plotly), selecting the best fit for your team.
+                  </div>
+                </div>
+              </div>
+              <div class="faq-item">
+                <button class="faq-trigger" type="button" aria-expanded="false">
+                  <span>How does DataWise MW handle sensitive or health data?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-panel">
+                  <div class="faq-panel-inner">
+                    Sensitive, program, and personal records are handled with strict care, minimal exposure, and clear documentation in line with Malawian data protection requirements.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </article>
+
+        <!-- Right Rail -->
+        <aside class="right-rail" aria-label="Sidebar">
+          <div class="author-block">
+            <div class="author-name">by DataWise MW Team</div>
+            <div class="author-date">Updated Dec 2026 · Malawi</div>
+          </div>
+
+          <div class="poster-card">
+            <div class="poster-card-content">
+              <div class="poster-eyebrow">DataWise MW</div>
+              <h3>Insights &amp; Guides</h3>
+              <p>Read practical articles, data quality notes, and walkthrough videos published by our team.</p>
+            </div>
+            <div class="poster-card-foot">
+              <img src="assets/logo-mark.png" alt="" width="34" height="34" style="background:#fff;border-radius:8px;padding:3px;">
+              <a class="poster-pill" href="articles.html">Explore ↗</a>
+            </div>
+          </div>
+
+          <div class="popular-posts">
+            <h3>Popular posts</h3>
+            <div data-popular-posts></div>
+          </div>
+
+          <div class="rail-sticky" style="display:flex;flex-direction:column;gap:2.25rem;">
+            <div class="rail-newsletter">
+              <h3>Get practical data tips</h3>
+              <p>Notes on data cleaning, dashboards, validation rules, and everyday analytics for teams in Malawi.</p>
+              <form data-mailto-subscribe>
+                <label class="sr-only" for="rail-email">Email address</label>
+                <input id="rail-email" type="email" placeholder="Enter email" required>
+                <button class="btn btn-primary" type="submit">Subscribe</button>
+              </form>
+            </div>
+
+            <div class="right-promo-card">
+              <img src="assets/promo-card.jpg" alt="Analytics trend chart on a monitor screen" loading="lazy" width="640" height="384">
+              <h3>Clean data for every decision.</h3>
+              <a class="right-promo-link" href="services.html">Explore DataWise MW <span>&gt;</span></a>
+            </div>
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo-wrap">
+            <img src="assets/logo-datawise.png" alt="DataWise MW logo" width="150" height="50">
+          </div>
+          <p>DataWise MW is where messy data becomes something you can trust and act on — helping businesses, clinics, schools, and organizations in Malawi and across Africa.</p>
+          <div class="social-row">
+            <a class="social-link" href="https://wa.me/265892094391?text=Hello%20DataWise%20MW%2C%20I%20would%20like%20to%20inquire%20about%20your%20services." target="_blank" rel="noopener noreferrer" aria-label="Chat with DataWise MW on WhatsApp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.2c-.24.68-1.42 1.3-1.96 1.38-.5.07-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.36-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.26-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.14.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"/></svg>
+            </a>
+            <a class="social-link" href="mailto:datawisemw@gmail.com" aria-label="Email DataWise MW">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="2"/><path d="M3 7l9 6 9-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </a>
+            <a class="social-link" href="https://www.instagram.com/datawisemw" target="_blank" rel="noopener noreferrer" aria-label="DataWise MW on Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+            </a>
+            <a class="social-link" href="https://www.facebook.com/datawisemw" target="_blank" rel="noopener noreferrer" aria-label="DataWise MW on Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 9h3V5h-3c-2.2 0-4 1.8-4 4v2H7v4h3v5h4v-5h3l1-4h-4V9z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services &amp; Tools</a></li>
+            <li><a href="articles.html">Videos &amp; Writings</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>What We Do</h4>
+          <ul class="footer-links">
+            <li><a href="services.html#cleaning">Data Cleaning &amp; Validation</a></li>
+            <li><a href="services.html#integration">Integration &amp; Migration</a></li>
+            <li><a href="services.html#analysis">End-to-End Analysis</a></li>
+            <li><a href="services.html#dashboards">Dashboards &amp; Reporting</a></li>
+            <li><a href="services.html#training">AI Work &amp; Team Training</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Contact</h4>
+          <ul class="footer-links">
+            <li><a href="https://wa.me/265892094391?text=Hello%20DataWise%20MW%2C%20I%20would%20like%20to%20inquire%20about%20your%20services." target="_blank" rel="noopener noreferrer">WhatsApp · 0892094391</a></li>
+            <li><a href="mailto:datawisemw@gmail.com">datawisemw@gmail.com</a></li>
+            <li><a href="https://www.instagram.com/datawisemw" target="_blank" rel="noopener noreferrer">Instagram · @datawisemw</a></li>
+            <li><a href="https://www.facebook.com/datawisemw" target="_blank" rel="noopener noreferrer">Facebook · DataWise MW</a></li>
+            <li style="color:rgba(255,255,255,0.72);font-size:0.92rem;">Location: Malawi</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          <span>&copy; <span data-year>2026</span> DataWise MW. All rights reserved.</span>
+          <div class="footer-credits">Photos via Unsplash.</div>
+        </div>
+        <div>
+          <strong>Built in Malawi</strong>
+          <a class="footer-admin-link" href="studio.html" rel="nofollow">Admin</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+    <div class="mobile-drawer-panel">
+      <div class="mobile-drawer-head">
+        <img src="assets/logo-datawise.png" alt="DataWise MW" height="32" style="width:auto;">
+        <button class="mobile-toggle" type="button" data-mobile-close aria-label="Close menu">✕</button>
+      </div>
+      <div class="mobile-drawer-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="services.html">Services &amp; Tools</a>
+        <a href="articles.html">Videos &amp; Writings</a>
+        <a href="contact.html">Contact</a>
+        <div class="mobile-drawer-divider">On This Page</div>
+        <a href="#core-services" data-mobile-close>Data Cleaning &amp; Engineering</a>
+        <a href="#analysis-end-to-end" data-mobile-close>End-to-End Analysis</a>
+        <a href="#dashboards-and-ai" data-mobile-close>Dashboards, AI &amp; Training</a>
+        <a href="#faq" data-mobile-close>FAQ</a>
+      </div>
+      <a class="btn btn-primary" href="contact.html" style="width:100%;margin-top:auto;">Work with us</a>
+    </div>
+  </div>
+
+  <!-- Search Modal -->
+  <div class="search-modal" id="search-modal" role="dialog" aria-modal="true" aria-label="Search DataWise MW">
+    <div class="search-modal-box">
+      <div class="search-modal-head">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="#002050" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="#002050" stroke-width="2" stroke-linecap="round"/></svg>
+        <input id="global-search-input" type="search" placeholder="Search services, writings, or videos..." autocomplete="off">
+        <button class="btn btn-ghost btn-sm" type="button" data-search-close>Close</button>
+      </div>
+      <div class="search-results" id="global-search-results"></div>
+    </div>
+  </div>
+
+  <script src="js/content-store.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var wrap = document.getElementById('home-latest-posts');
+      if (!wrap || !window.DWStore) return;
+      var items = window.DWStore.getAllPosts().slice(0, 4);
+      wrap.innerHTML = items.map(function (p) {
+        var isVid = p.type === 'video';
+        return '<a class="content-card" href="post.html?id=' + encodeURIComponent(p.id) + '" style="text-decoration:none;">' +
+          '<div class="content-card-media">' +
+            '<img src="' + window.DWStore.escapeHtml(p.cover || (isVid ? 'assets/video-cover-code.jpg' : 'assets/article-cleaning.jpg')) + '" alt="' + window.DWStore.escapeHtml(p.title) + '" loading="lazy">' +
+            '<span class="type-pill' + (isVid ? ' video' : '') + '">' + (isVid ? 'Video' : 'Article') + '</span>' +
+          '</div>' +
+          '<div class="content-card-body">' +
+            '<div class="content-card-kicker">' + window.DWStore.escapeHtml(p.category || 'Insights') + '</div>' +
+            '<h3>' + window.DWStore.escapeHtml(p.title) + '</h3>' +
+            '<p>' + window.DWStore.escapeHtml(p.excerpt || '') + '</p>' +
+            '<div class="content-card-meta"><span>' + window.DWStore.escapeHtml(p.updatedAt || '') + '</span><span>' + window.DWStore.escapeHtml(p.readTime || '') + '</span></div>' +
+          '</div></a>';
+      }).join('');
+    });
+  </script>
+</body>
+</html>

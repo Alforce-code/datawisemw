@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Placeholder: Training workshop and practical video tutorials">
+  <rect width="800" height="450" fill="#E4F7F7"/>
+  <rect x="70" y="54" width="660" height="318" rx="16" fill="#002050"/>
+  <circle cx="400" cy="213" r="48" fill="#FF6200"/>
+  <polygon points="386,188 386,238 428,213" fill="#FFFFFF"/>
+  <rect x="110" y="90" width="170" height="14" rx="4" fill="#00B0B0" opacity="0.85"/>
+  <rect x="110" y="328" width="580" height="8" rx="4" fill="#FFFFFF" opacity="0.2"/>
+  <rect x="110" y="328" width="240" height="8" rx="4" fill="#FF6200"/>
+  <text x="400" y="414" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#002050">VIDEO TUTORIAL COVER · REPLACE WITH REAL THUMBNAIL (video-cover, 1200×675px)</text>
+</svg>

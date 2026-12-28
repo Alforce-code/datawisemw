@@ -1,0 +1,5 @@
+{
+  "source": "DataWise MW Content Studio",
+  "note": "Drop exported posts from studio.html into the posts array below when deploying publicly so all visitors see them.",
+  "posts": []
+}

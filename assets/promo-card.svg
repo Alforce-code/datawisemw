@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360" role="img" aria-label="Placeholder: DataWise MW analytics report thumbnail">
+  <defs>
+    <linearGradient id="pcbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#002050"/>
+      <stop offset="100%" stop-color="#009DA0"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" fill="url(#pcbg)"/>
+  <rect x="52" y="56" width="496" height="248" rx="14" fill="#FFFFFF" opacity="0.96"/>
+  <rect x="82" y="88" width="130" height="14" rx="4" fill="#002050"/>
+  <rect x="82" y="114" width="90" height="8" rx="3" fill="#009DA0"/>
+  <rect x="82" y="160" width="46" height="110" rx="6" fill="#002050"/>
+  <rect x="148" y="190" width="46" height="80" rx="6" fill="#009DA0"/>
+  <rect x="214" y="140" width="46" height="130" rx="6" fill="#00B0B0"/>
+  <rect x="280" y="176" width="46" height="94" rx="6" fill="#003868"/>
+  <rect x="346" y="120" width="46" height="150" rx="6" fill="#FF6200"/>
+  <rect x="412" y="152" width="46" height="118" rx="6" fill="#009DA0"/>
+  <path d="M98 188 Q200 135 280 154 T442 96" fill="none" stroke="#FF6200" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="442" cy="96" r="7" fill="#FFFFFF" stroke="#FF6200" stroke-width="3.5"/>
+</svg>
